@@ -1,0 +1,163 @@
+﻿  MyForm.cpp
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.cpp(1,1): warning C4828: The file contains a character starting at offset 0x19 that is illegal in the current source character set (codepage 65001).
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.cpp(1,1): warning C4828: The file contains a character starting at offset 0x1c that is illegal in the current source character set (codepage 65001).
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.cpp(1,1): warning C4828: The file contains a character starting at offset 0x1d that is illegal in the current source character set (codepage 65001).
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.cpp(1,1): warning C4828: The file contains a character starting at offset 0x21 that is illegal in the current source character set (codepage 65001).
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.cpp(1,1): warning C4828: The file contains a character starting at offset 0x24 that is illegal in the current source character set (codepage 65001).
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.cpp(1,1): warning C4828: The file contains a character starting at offset 0x29 that is illegal in the current source character set (codepage 65001).
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.cpp(1,1): warning C4828: The file contains a character starting at offset 0x2c that is illegal in the current source character set (codepage 65001).
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.cpp(1,1): warning C4828: The file contains a character starting at offset 0x2f that is illegal in the current source character set (codepage 65001).
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.cpp(1,1): warning C4828: The file contains a character starting at offset 0x33 that is illegal in the current source character set (codepage 65001).
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.cpp(1,1): warning C4828: The file contains a character starting at offset 0x37 that is illegal in the current source character set (codepage 65001).
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.cpp(1,1): warning C4828: The file contains a character starting at offset 0x3a that is illegal in the current source character set (codepage 65001).
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.cpp(1,1): warning C4828: The file contains a character starting at offset 0x128 that is illegal in the current source character set (codepage 65001).
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.cpp(1,1): warning C4828: The file contains a character starting at offset 0x12a that is illegal in the current source character set (codepage 65001).
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.cpp(1,1): warning C4828: The file contains a character starting at offset 0x12c that is illegal in the current source character set (codepage 65001).
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.cpp(1,1): warning C4828: The file contains a character starting at offset 0x12e that is illegal in the current source character set (codepage 65001).
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.cpp(1,1): warning C4828: The file contains a character starting at offset 0x12f that is illegal in the current source character set (codepage 65001).
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.cpp(1,1): warning C4828: The file contains a character starting at offset 0x130 that is illegal in the current source character set (codepage 65001).
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.cpp(1,1): warning C4828: The file contains a character starting at offset 0x13d that is illegal in the current source character set (codepage 65001).
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.cpp(1,1): warning C4828: The file contains a character starting at offset 0x140 that is illegal in the current source character set (codepage 65001).
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.cpp(1,1): warning C4828: The file contains a character starting at offset 0x14b that is illegal in the current source character set (codepage 65001).
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.cpp(1,1): warning C4828: The file contains a character starting at offset 0x14e that is illegal in the current source character set (codepage 65001).
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.cpp(1,1): warning C4828: The file contains a character starting at offset 0x152 that is illegal in the current source character set (codepage 65001).
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.cpp(1,1): warning C4828: The file contains a character starting at offset 0x156 that is illegal in the current source character set (codepage 65001).
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.cpp(1,1): warning C4828: The file contains a character starting at offset 0x157 that is illegal in the current source character set (codepage 65001).
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(1,1): warning C4828: The file contains a character starting at offset 0x940 that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(1,1): warning C4828: The file contains a character starting at offset 0x942 that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(1,1): warning C4828: The file contains a character starting at offset 0x945 that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(1,1): warning C4828: The file contains a character starting at offset 0x948 that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(1,1): warning C4828: The file contains a character starting at offset 0x94b that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(1,1): warning C4828: The file contains a character starting at offset 0x94e that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(1,1): warning C4828: The file contains a character starting at offset 0x954 that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(1,1): warning C4828: The file contains a character starting at offset 0x955 that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(1,1): warning C4828: The file contains a character starting at offset 0x958 that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(1,1): warning C4828: The file contains a character starting at offset 0x95b that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(1,1): warning C4828: The file contains a character starting at offset 0x96d that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(1,1): warning C4828: The file contains a character starting at offset 0x970 that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(1,1): warning C4828: The file contains a character starting at offset 0x973 that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(1,1): warning C4828: The file contains a character starting at offset 0x976 that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(1,1): warning C4828: The file contains a character starting at offset 0x2ee8 that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(1,1): warning C4828: The file contains a character starting at offset 0x2eea that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(1,1): warning C4828: The file contains a character starting at offset 0x2eee that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(1,1): warning C4828: The file contains a character starting at offset 0x2ef1 that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(1,1): warning C4828: The file contains a character starting at offset 0x2ef5 that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(1,1): warning C4828: The file contains a character starting at offset 0x2ef9 that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(1,1): warning C4828: The file contains a character starting at offset 0x2efc that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(1,1): warning C4828: The file contains a character starting at offset 0x304e that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(1,1): warning C4828: The file contains a character starting at offset 0x3052 that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(1,1): warning C4828: The file contains a character starting at offset 0x3055 that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(1,1): warning C4828: The file contains a character starting at offset 0x3059 that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(1,1): warning C4828: The file contains a character starting at offset 0x305f that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(1,1): warning C4828: The file contains a character starting at offset 0x3063 that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(1,1): warning C4828: The file contains a character starting at offset 0x3066 that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(1,1): warning C4828: The file contains a character starting at offset 0x3069 that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(1,1): warning C4828: The file contains a character starting at offset 0x32b5 that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(1,1): warning C4828: The file contains a character starting at offset 0x32b7 that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(1,1): warning C4828: The file contains a character starting at offset 0x32e7 that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(1,1): warning C4828: The file contains a character starting at offset 0x32e9 that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(1,1): warning C4828: The file contains a character starting at offset 0x32ed that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(1,1): warning C4828: The file contains a character starting at offset 0x331d that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(1,1): warning C4828: The file contains a character starting at offset 0x331f that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(1,1): warning C4828: The file contains a character starting at offset 0x3320 that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(1,1): warning C4828: The file contains a character starting at offset 0x3352 that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(1,1): warning C4828: The file contains a character starting at offset 0x3354 that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(1,1): warning C4828: The file contains a character starting at offset 0x3358 that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(1,1): warning C4828: The file contains a character starting at offset 0x3359 that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(227,32): error C2001: newline in constant
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(228,36): error C2001: newline in constant
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(229,35): error C2001: newline in constant
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(230,38): error C2001: newline in constant
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\MyForm.h(230,22): error C1075: '(': no matching token found
+  (compiling source file 'MyForm.cpp')
+  
